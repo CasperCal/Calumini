@@ -5,7 +5,18 @@ description: Creates a shared AI workspace, a folder of Markdown notes that Clau
 
 # Set up a shared AI workspace
 
-Create the folder from the files in `assets/workspace/` next to this skill, then help the user connect each AI tool.
+Create the folder from the files in `assets/templates/` next to this skill, then help the user connect each AI tool.
+
+The templates have neutral names so that no tool loads them from inside the plugin. Give each one its real name when you copy it:
+
+| Template in `assets/templates/` | Save in the workspace as |
+| --- | --- |
+| `rules.template.md` | `AGENTS.md` |
+| `claude-pointer.template.md` | `CLAUDE.md` |
+| `gemini-pointer.template.md` | `GEMINI.md` |
+| `memory.template.md` | `MEMORY.md` |
+| `handoff.template.md` | `HANDOFF.md` |
+| `project.template.md` | `projects/_template.md` |
 
 ## 1. Choose the folder
 
@@ -17,11 +28,11 @@ If the user's folder can't be reached, say so. Offer the template files as a dow
 
 List the folder before writing.
 
-- **Empty or new:** copy everything from `assets/workspace/`.
+- **Empty or new:** copy every template under its real name.
 - **Has workspace files already:** never overwrite them. Show which files are missing and which differ, and add only what the user agrees to.
 - **Has an older `GEMINI.md` or `CLAUDE.md` holding the full rules:** offer to move the rules to `AGENTS.md` and turn those files into pointers.
 
-Copy the files as they are. `AGENTS.md` needs no editing.
+Change only the names, not the contents. `AGENTS.md` needs no editing.
 
 ## 3. Fill in MEMORY.md
 

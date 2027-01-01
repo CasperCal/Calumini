@@ -1,6 +1,6 @@
 {
   "name": "calumini",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Give Claude, Gemini, ChatGPT (Codex), Grok and other AI tools one shared folder of plain Markdown notes, so a decision made in one is known in the others.",
   "author": {
     "name": "CasperCal",

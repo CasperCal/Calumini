@@ -39,7 +39,18 @@ Then ask: "Set up a shared AI workspace."
 
 ### Without the plugin
 
-Copy the contents of [`skills/setup-workspace/assets/workspace`](skills/setup-workspace/assets/workspace) into a new folder, fill in `MEMORY.md`, and open that folder in your AI tools.
+Copy the files from [`skills/setup-workspace/assets/templates`](skills/setup-workspace/assets/templates) into a new folder under these names:
+
+| Template | Save as |
+| --- | --- |
+| `rules.template.md` | `AGENTS.md` |
+| `claude-pointer.template.md` | `CLAUDE.md` |
+| `gemini-pointer.template.md` | `GEMINI.md` |
+| `memory.template.md` | `MEMORY.md` |
+| `handoff.template.md` | `HANDOFF.md` |
+| `project.template.md` | `projects/_template.md` |
+
+Then fill in `MEMORY.md` and open that folder in your AI tools.
 
 ### Claude app
 

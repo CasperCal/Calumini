@@ -1,0 +1,14 @@
+{
+  "name": "caspercal-plugins",
+  "description": "Plugins by CasperCal",
+  "owner": {
+    "name": "CasperCal"
+  },
+  "plugins": [
+    {
+      "name": "claumini",
+      "source": "./",
+      "description": "One shared folder of plain Markdown notes for Claude, Gemini, ChatGPT (Codex), Grok and other AI tools."
+    }
+  ]
+}

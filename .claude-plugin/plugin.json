@@ -1,0 +1,13 @@
+{
+  "name": "claumini",
+  "version": "0.1.0",
+  "description": "Give Claude, Gemini, ChatGPT (Codex), Grok and other AI tools one shared folder of plain Markdown notes, so a decision made in one is known in the others.",
+  "author": {
+    "name": "CasperCal",
+    "url": "https://github.com/CasperCal"
+  },
+  "homepage": "https://github.com/CasperCal/Claumini",
+  "repository": "https://github.com/CasperCal/Claumini",
+  "license": "MIT",
+  "keywords": ["memory", "handoff", "context", "agents-md", "multi-ai", "markdown"]
+}

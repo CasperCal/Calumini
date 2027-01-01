@@ -20,6 +20,12 @@ Each AI assistant keeps its own memory. If you use more than one, you end up exp
 
 Each AI reads the notes at the start of a session, checks for changed files before it replies, and saves when something worth keeping changed. It edits only the lines that changed and signs them with its name.
 
+### Commands
+
+Say **"save state"** or **"hand off"** to explicitly make an AI check the conversation against the shared workspace and save anything it missed.
+
+You shouldn't normally need them. The rules already tell each AI to check the workspace before every reply, re-read the files that changed, and save anything new afterwards. Use the commands as a safety net, for example before you switch to another AI.
+
 ## Install
 
 ### Claude Code

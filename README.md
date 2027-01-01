@@ -4,6 +4,14 @@ Calumini is a shared AI workspace: one folder of plain Markdown notes that sever
 
 No server, no account and no database. The notes stay in a folder you choose, and you can open and edit them yourself.
 
+## What you get
+
+- **Ongoing syncing.** Each AI is told to check the shared notes before it replies and save new decisions afterwards. You don't have to ask.
+- **A one-time setup.** The `setup-workspace` skill creates the folder, the shared rules and the steps for each AI tool.
+- **Manual control.** The `sync-workspace` skill catches Claude up or saves everything when you ask.
+
+The syncing comes from rules that each AI follows, not from a program running in the background.
+
 ## The problem
 
 Each AI assistant keeps its own memory. If you use more than one, you end up explaining the same project twice and copying answers between them.

@@ -1,7 +1,7 @@
 {
   "name": "calumini",
-  "version": "0.1.1",
-  "description": "Give Claude, Gemini, ChatGPT (Codex), Grok and other AI tools one shared folder of plain Markdown notes, so a decision made in one is known in the others.",
+  "version": "0.1.2",
+  "description": "Keeps Claude, Gemini, ChatGPT (Codex), Grok and other AI tools in sync through one shared folder of notes. After a one-time setup, each AI is told to check the notes before it replies and save new decisions afterwards.",
   "author": {
     "name": "CasperCal",
     "url": "https://github.com/CasperCal"

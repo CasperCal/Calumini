@@ -1,6 +1,6 @@
 ---
 name: sync-workspace
-description: Reads and updates the user's shared AI workspace (AGENTS.md, MEMORY.md, HANDOFF.md, projects/). Use when the user says "save state", "hand off", "what did we last decide", "catch up", "what did Gemini change" or "record this in the workspace", or when their instructions mention a Shared Workspace Protocol.
+description: Keeps Claude in sync with the user's other AI tools by checking their shared workspace for changes and saving new decisions, status and next steps to it. Use when the user says "save state", "hand off", "what did we last decide", "catch up", "what did Gemini change" or "record this in the workspace", or when their instructions mention a Shared Workspace Protocol.
 ---
 
 # Sync the shared AI workspace

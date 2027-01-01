@@ -99,6 +99,10 @@ Chat websites can't open a folder on your computer. The rules tell an AI that ca
 - Every connected tool can read everything in the folder, and sends what it reads to its provider. Keep private details out.
 - Nothing here blocks a tool from ignoring the rules.
 
+## Privacy
+
+Calumini sends nothing to its developer. Your notes stay in your folder, and the AI tools you connect can read them. See the [privacy policy](PRIVACY.md).
+
 ## Credits
 
 Designed by [CasperCal](https://github.com/CasperCal) and built with Claude.

@@ -1,6 +1,6 @@
 {
   "name": "calumini",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Keeps Claude, Gemini, ChatGPT (Codex), Grok and other AI tools in sync through one shared folder of notes. After a one-time setup, each AI is told to check the notes before it replies and save new decisions afterwards.",
   "author": {
     "name": "CasperCal",
@@ -9,5 +9,6 @@
   "homepage": "https://github.com/CasperCal/Calumini",
   "repository": "https://github.com/CasperCal/Calumini",
   "license": "MIT",
+  "privacyPolicyUrl": "https://github.com/CasperCal/Calumini/blob/main/PRIVACY.md",
   "keywords": ["memory", "handoff", "context", "agents-md", "multi-ai", "markdown"]
 }

@@ -84,6 +84,8 @@ Chat websites can't open a folder on your computer. The rules tell an AI that ca
 
 Designed by [CasperCal](https://github.com/CasperCal) and built with Claude.
 
+The name combines Claude and Gemini, the first two AIs it connected, with my last name, Caluwe.
+
 Independent project, not affiliated with Anthropic, Google, OpenAI, xAI or GitHub.
 
 ## License

@@ -1,6 +1,6 @@
-# Claumini
+# Calumini
 
-Claumini is a shared AI workspace: one folder of plain Markdown notes that several AI tools read and write together. Decide something with Claude, and Gemini knows about it at your next message.
+Calumini is a shared AI workspace: one folder of plain Markdown notes that several AI tools read and write together. Decide something with Claude, and Gemini knows about it at your next message.
 
 No server, no account and no database. The notes stay in a folder you choose, and you can open and edit them yourself.
 
@@ -31,8 +31,8 @@ You shouldn't normally need them. The rules already tell each AI to check the wo
 ### Claude Code
 
 ```
-claude plugin marketplace add CasperCal/Claumini
-claude plugin install claumini@caspercal-plugins
+claude plugin marketplace add CasperCal/Calumini
+claude plugin install calumini@caspercal-plugins
 ```
 
 Then ask: "Set up a shared AI workspace."

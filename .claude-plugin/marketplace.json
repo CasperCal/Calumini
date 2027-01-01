@@ -6,7 +6,7 @@
   },
   "plugins": [
     {
-      "name": "claumini",
+      "name": "calumini",
       "source": "./",
       "description": "One shared folder of plain Markdown notes for Claude, Gemini, ChatGPT (Codex), Grok and other AI tools."
     }
